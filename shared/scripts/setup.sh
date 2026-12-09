@@ -45,8 +45,6 @@ sudo apt-get clean
 
 sudo ufw disable || echo "ufw not installed"
 
-# Consul Template 
-
 ## Configure
 sudo mkdir -p $CONSULTEMPLATECONFIGDIR
 sudo chmod 755 $CONSULTEMPLATECONFIGDIR
